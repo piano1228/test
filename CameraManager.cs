@@ -8,6 +8,7 @@ public class CameraManager : MonoBehaviour
 
     [SerializeField] private float limitX = 100.0f;
 
+	//[SerializeField] private float limitY = 100.0f;
 
     private void LateUpdate()
     {
