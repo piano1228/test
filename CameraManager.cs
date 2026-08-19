@@ -10,6 +10,8 @@ public class CameraManager : MonoBehaviour
 
 	//[SerializeField] private float limitY = 100.0f;
 
+	//‚¤‚ñ‚±‚ñ‚É‚¿‚í
+
     private void LateUpdate()
     {
         FollowPlayer();
